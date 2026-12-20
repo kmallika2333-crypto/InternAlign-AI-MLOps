@@ -12,7 +12,7 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install -r requirements.txt
-      - run: pytest -q
+      - run: python -m pytest -q
       - run: python -m pipelines.validate_data
       - name: Build Docker image
         run: docker build -t internalign-ai:${{ github.sha }} .
