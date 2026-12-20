@@ -1,0 +1,42 @@
+schema: '2.0'
+stages:
+  validate_data:
+    cmd: python -m pipelines.validate_data
+    deps:
+    - path: data/ml_training_data.csv
+      hash: md5
+      md5: 4c37dbfdc6c2c15ab62dc8f6e2988637
+      size: 19048
+    - path: pipelines/validate_data.py
+      hash: md5
+      md5: 25718cf469efbee08838d2a659c682e3
+      size: 643
+    outs:
+    - path: artifacts/data_validation.json
+      hash: md5
+      md5: a56ce5e320b58129e724c7c846aa4d9c
+      size: 267
+  train_model:
+    cmd: python -m pipelines.train
+    deps:
+    - path: data/ml_training_data.csv
+      hash: md5
+      md5: 4c37dbfdc6c2c15ab62dc8f6e2988637
+      size: 19048
+    - path: pipelines/train.py
+      hash: md5
+      md5: c131fa2d185e5082d3f3d2e3a59308f1
+      size: 3626
+    - path: pipelines/validate_data.py
+      hash: md5
+      md5: 25718cf469efbee08838d2a659c682e3
+      size: 643
+    outs:
+    - path: artifacts/latest_metrics.json
+      hash: md5
+      md5: 9adb61bd7c894db05a5d3b6b42f597d7
+      size: 249
+    - path: models/internalign_model.joblib
+      hash: md5
+      md5: f1007f7b9fa8a44eac1b81373a2b9126
+      size: 1818

@@ -1,0 +1,19 @@
+stages:
+  validate_data:
+    cmd: python -m pipelines.validate_data
+    deps:
+      - data/ml_training_data.csv
+      - pipelines/validate_data.py
+    outs:
+      - artifacts/data_validation.json
+  train_model:
+    cmd: python -m pipelines.train
+    deps:
+      - data/ml_training_data.csv
+      - pipelines/train.py
+      - pipelines/validate_data.py
+    outs:
+      - models/internalign_model.joblib
+    metrics:
+      - artifacts/latest_metrics.json:
+          cache: false

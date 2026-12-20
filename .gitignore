@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+mlruns/
+mlflow.db
+artifacts/
+models/*.joblib
+.dvc/cache/
+.env
+.pytest_cache/
+
+# Local MLflow databases and backups
+mlflow*.db
+mlflow*.db-*

@@ -1,0 +1,61 @@
+Role,Company,Skills,Domain,Work Mode,Experience Level,Eligible Degree,Eligible Year,Stipend,Location,Duration
+Python Developer Intern,Aster Labs,"Power BI, React, PyTorch",Artificial Intelligence,Remote,Intermediate,BE/BTech,Any,12000,Remote,6 months
+Machine Learning Intern,BlueNova Technologies,"Statistics, Git, React, TensorFlow, Data Analysis, Machine Learning",Data Science,Hybrid,Beginner,MCA,3rd Year,10000,Pune,2 months
+Data Analyst Intern,Crest Analytics,"Cloud, Communication, SQL",Software Development,Remote,Intermediate,Any,Final Year,15000,Hyderabad,2 months
+Web Developer Intern,DigiBridge,"Excel, Power BI, HTML, NLP, NumPy, TensorFlow",Web Development,Remote,Intermediate,BSc,Final Year,15000,Hyderabad,6 months
+AI Research Intern,Elevate AI,"SQL, JavaScript, HTML, Communication",Cloud Computing,Hybrid,Beginner,BSc,2nd Year,8000,Hyderabad,3 months
+Cloud Engineering Intern,FutureStack,"Pandas, CSS, PyTorch, NLP, Git",Analytics,On-site,Beginner,MCA,Final Year,10000,Remote,2 months
+Business Data Intern,GreenByte,"Excel, PyTorch, Pandas",Artificial Intelligence,On-site,Beginner,BSc,Final Year,15000,Chennai,3 months
+NLP Intern,HexaWorks,"Data Analysis, Statistics, React, NumPy, Cloud",Data Science,Remote,Beginner,BSc,3rd Year,10000,Remote,3 months
+Software Testing Intern,InnoSphere,"Power BI, PyTorch, TensorFlow",Software Development,Remote,Intermediate,BSc,2nd Year,12000,Bengaluru,3 months
+Frontend Developer Intern,Jupiter Systems,"NumPy, Communication, Java, CSS",Web Development,Remote,Intermediate,Any,Final Year,8000,Remote,2 months
+Python Developer Intern,KiteTech,"TensorFlow, Machine Learning, Cloud, Statistics",Cloud Computing,Hybrid,Beginner,BCA,Final Year,8000,Bengaluru,3 months
+Machine Learning Intern,Lumina Data,"Machine Learning, SQL, NLP",Analytics,Hybrid,Intermediate,Any,Final Year,12000,Remote,2 months
+Data Analyst Intern,Aster Labs,"Pandas, Excel, PyTorch, React",Artificial Intelligence,On-site,Intermediate,BSc,2nd Year,18000,Bengaluru,3 months
+Web Developer Intern,BlueNova Technologies,"Excel, JavaScript, CSS",Data Science,On-site,Beginner,BE/BTech,Final Year,18000,Hyderabad,6 months
+AI Research Intern,Crest Analytics,"NLP, React, PyTorch, Power BI",Software Development,Hybrid,Intermediate,Any,2nd Year,15000,Hyderabad,6 months
+Cloud Engineering Intern,DigiBridge,"Pandas, Power BI, Excel, Cloud",Web Development,On-site,Beginner,BSc,3rd Year,10000,Hyderabad,3 months
+Business Data Intern,Elevate AI,"Data Analysis, Cloud, SQL",Cloud Computing,On-site,Beginner,BSc,Any,8000,Pune,2 months
+NLP Intern,FutureStack,"Statistics, Data Analysis, Machine Learning, TensorFlow",Analytics,Remote,Beginner,MCA,Final Year,12000,Pune,3 months
+Software Testing Intern,GreenByte,"AWS, Statistics, Pandas, Java, Python",Artificial Intelligence,Remote,Beginner,BE/BTech,2nd Year,15000,Pune,3 months
+Frontend Developer Intern,HexaWorks,"Machine Learning, React, NLP, Communication, AWS, Java",Data Science,Hybrid,Beginner,Any,2nd Year,15000,Bengaluru,6 months
+Python Developer Intern,InnoSphere,"Java, Statistics, Machine Learning, Cloud, JavaScript",Software Development,Remote,Intermediate,BSc,3rd Year,18000,Chennai,2 months
+Machine Learning Intern,Jupiter Systems,"Problem Solving, Statistics, TensorFlow",Web Development,Remote,Beginner,BCA,3rd Year,10000,Hyderabad,6 months
+Data Analyst Intern,KiteTech,"JavaScript, Power BI, Problem Solving, NumPy",Cloud Computing,Hybrid,Intermediate,MCA,2nd Year,18000,Remote,2 months
+Web Developer Intern,Lumina Data,"AWS, JavaScript, Python",Analytics,On-site,Beginner,MCA,Any,15000,Remote,6 months
+AI Research Intern,Aster Labs,"Cloud, Git, Machine Learning",Artificial Intelligence,Remote,Intermediate,BE/BTech,3rd Year,10000,Hyderabad,6 months
+Cloud Engineering Intern,BlueNova Technologies,"Power BI, CSS, Data Analysis",Data Science,On-site,Intermediate,BE/BTech,Any,5000,Bengaluru,6 months
+Business Data Intern,Crest Analytics,"PyTorch, Pandas, HTML, TensorFlow, Machine Learning, Power BI",Software Development,On-site,Intermediate,BE/BTech,Final Year,10000,Pune,3 months
+NLP Intern,DigiBridge,"Python, Pandas, Communication",Web Development,Remote,Beginner,BSc,Final Year,5000,Hyderabad,3 months
+Software Testing Intern,Elevate AI,"CSS, PyTorch, Problem Solving, Communication, Cloud, NumPy",Cloud Computing,On-site,Beginner,BCA,Any,12000,Remote,2 months
+Frontend Developer Intern,FutureStack,"AWS, Communication, JavaScript, Machine Learning",Analytics,On-site,Intermediate,BE/BTech,Final Year,18000,Pune,2 months
+Python Developer Intern,GreenByte,"Machine Learning, Statistics, TensorFlow, React, Git",Artificial Intelligence,Remote,Intermediate,Any,3rd Year,8000,Remote,6 months
+Machine Learning Intern,HexaWorks,"Python, Git, TensorFlow, CSS, HTML, Power BI",Data Science,On-site,Beginner,BE/BTech,2nd Year,12000,Chennai,3 months
+Data Analyst Intern,InnoSphere,"Machine Learning, Java, Data Analysis, PyTorch, CSS, Cloud",Software Development,On-site,Intermediate,BE/BTech,2nd Year,12000,Hyderabad,2 months
+Web Developer Intern,Jupiter Systems,"Problem Solving, Power BI, Communication",Web Development,Remote,Intermediate,Any,2nd Year,12000,Hyderabad,2 months
+AI Research Intern,KiteTech,"JavaScript, NLP, Statistics",Cloud Computing,On-site,Intermediate,BCA,Any,5000,Hyderabad,3 months
+Cloud Engineering Intern,Lumina Data,"Cloud, Machine Learning, React",Analytics,Remote,Beginner,Any,Final Year,5000,Pune,3 months
+Business Data Intern,Aster Labs,"TensorFlow, Power BI, Git, HTML, JavaScript",Artificial Intelligence,On-site,Intermediate,BCA,Any,10000,Bengaluru,6 months
+NLP Intern,BlueNova Technologies,"NumPy, Data Analysis, Java",Data Science,Hybrid,Beginner,Any,Any,10000,Remote,3 months
+Software Testing Intern,Crest Analytics,"Excel, Git, Power BI, SQL, Machine Learning, CSS",Software Development,On-site,Intermediate,BE/BTech,Final Year,8000,Remote,3 months
+Frontend Developer Intern,DigiBridge,"AWS, Machine Learning, Power BI, Cloud, Communication, Excel",Web Development,On-site,Intermediate,BCA,Final Year,10000,Chennai,3 months
+Python Developer Intern,Elevate AI,"Pandas, Java, SQL",Cloud Computing,Remote,Beginner,BSc,Any,10000,Hyderabad,3 months
+Machine Learning Intern,FutureStack,"JavaScript, CSS, React, Data Analysis",Analytics,Remote,Intermediate,MCA,3rd Year,18000,Remote,3 months
+Data Analyst Intern,GreenByte,"Java, AWS, Git, Statistics, CSS, Problem Solving",Artificial Intelligence,On-site,Intermediate,Any,2nd Year,8000,Chennai,2 months
+Web Developer Intern,HexaWorks,"Cloud, Data Analysis, Statistics",Data Science,Remote,Intermediate,BSc,3rd Year,5000,Chennai,6 months
+AI Research Intern,InnoSphere,"Communication, React, SQL, Power BI, Pandas",Software Development,Hybrid,Intermediate,BCA,Final Year,18000,Chennai,6 months
+Cloud Engineering Intern,Jupiter Systems,"NumPy, PyTorch, Excel, SQL, Machine Learning, Cloud",Web Development,Hybrid,Beginner,BCA,2nd Year,10000,Chennai,3 months
+Business Data Intern,KiteTech,"AWS, Statistics, PyTorch, Power BI, Git",Cloud Computing,On-site,Beginner,BSc,Any,15000,Bengaluru,3 months
+NLP Intern,Lumina Data,"PyTorch, NumPy, HTML, Communication, NLP",Analytics,On-site,Intermediate,BSc,3rd Year,8000,Chennai,3 months
+Software Testing Intern,Aster Labs,"Pandas, Statistics, Communication, Excel, Java",Artificial Intelligence,On-site,Beginner,Any,3rd Year,8000,Pune,6 months
+Frontend Developer Intern,BlueNova Technologies,"CSS, Data Analysis, Cloud, JavaScript, Machine Learning, React",Data Science,On-site,Beginner,Any,2nd Year,18000,Remote,3 months
+Python Developer Intern,Crest Analytics,"TensorFlow, AWS, Machine Learning",Software Development,Hybrid,Beginner,Any,2nd Year,15000,Remote,3 months
+Machine Learning Intern,DigiBridge,"JavaScript, React, Statistics, Communication",Web Development,On-site,Intermediate,BSc,3rd Year,5000,Hyderabad,6 months
+Data Analyst Intern,Elevate AI,"Git, Data Analysis, JavaScript",Cloud Computing,Remote,Beginner,BSc,Final Year,5000,Chennai,2 months
+Web Developer Intern,FutureStack,"SQL, PyTorch, Communication, Statistics, Cloud",Analytics,Remote,Intermediate,BSc,Final Year,8000,Bengaluru,6 months
+AI Research Intern,GreenByte,"Communication, Python, Statistics, TensorFlow",Artificial Intelligence,On-site,Intermediate,MCA,Final Year,18000,Hyderabad,2 months
+Cloud Engineering Intern,HexaWorks,"Statistics, SQL, TensorFlow, Excel, NLP, NumPy",Data Science,On-site,Beginner,Any,2nd Year,8000,Bengaluru,2 months
+Business Data Intern,InnoSphere,"Data Analysis, PyTorch, AWS, Cloud, React",Software Development,On-site,Intermediate,Any,Any,5000,Hyderabad,2 months
+NLP Intern,Jupiter Systems,"Data Analysis, TensorFlow, Communication, Cloud, React",Web Development,Remote,Beginner,MCA,2nd Year,15000,Pune,2 months
+Software Testing Intern,KiteTech,"Pandas, SQL, Power BI, CSS",Cloud Computing,Hybrid,Intermediate,BE/BTech,3rd Year,18000,Pune,3 months
+Frontend Developer Intern,Lumina Data,"Problem Solving, Cloud, NumPy",Analytics,Hybrid,Intermediate,BSc,2nd Year,12000,Pune,6 months
